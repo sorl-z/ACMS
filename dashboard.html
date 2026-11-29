@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>ACMS | Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="dashboard.html"><span class="brand-mark">A</span><span>ACMS</span></a>
+    <p class="side-label">WORKSPACE</p>
+    <nav>
+      <a class="nav-link active" href="dashboard.html">▦ <span>Dashboard</span></a>
+      <a class="nav-link" href="dashboard.html">▤ <span>All Articles</span></a>
+      <a class="nav-link" href="article-form.html">＋ <span>Create Article</span></a>
+      <a class="nav-link" href="dashboard.html">▧ <span>Categories</span></a>
+    </nav>
+    <p class="side-label">PREFERENCES</p>
+    <nav><a class="nav-link" href="#">⚙ <span>Settings</span></a><a class="nav-link" href="index.html">↪ <span>Log out</span></a></nav>
+    <div class="sidebar-user"><div class="avatar">AD</div><div><strong>Admin User</strong><small>Administrator</small></div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><div><span class="muted small">Workspace /</span> <strong>Dashboard</strong></div><div class="top-actions"><span class="date-label">Friday, 6 November 2026</span><div class="avatar">AD</div></div></header>
+    <section class="content">
+      <div class="page-heading"><div><p class="eyebrow">CONTENT OVERVIEW</p><h1>Dashboard</h1><p class="muted">Here is what's happening with your content today.</p></div><a class="btn btn-primary" href="article-form.html">＋ Create article</a></div>
+      <div class="stats-grid">
+        <article class="stat-card"><div class="stat-top"><span>Total articles</span><span class="stat-icon blue">▤</span></div><strong class="stat-number">128</strong><span class="stat-note">All content records</span></article>
+        <article class="stat-card"><div class="stat-top"><span>Published</span><span class="stat-icon green">✓</span></div><strong class="stat-number">96</strong><span class="stat-note">Visible to readers</span></article>
+        <article class="stat-card"><div class="stat-top"><span>Drafts</span><span class="stat-icon orange">✎</span></div><strong class="stat-number">24</strong><span class="stat-note">Waiting for review</span></article>
+        <article class="stat-card"><div class="stat-top"><span>Categories</span><span class="stat-icon purple">▦</span></div><strong class="stat-number">8</strong><span class="stat-note">Content topics</span></article>
+      </div>
+      <section class="panel">
+        <div class="panel-heading"><div><h2>Recent articles</h2><p class="muted small">Review and manage your latest content.</p></div><a class="text-link" href="article-form.html">＋ New article</a></div>
+        <div class="toolbar"><input class="search" type="search" placeholder="⌕  Search articles..."><select aria-label="Filter category"><option>All categories</option><option>Technology</option><option>Education</option><option>Lifestyle</option></select><select aria-label="Filter status"><option>All statuses</option><option>Published</option><option>Draft</option></select></div>
+        <div class="table-wrap"><table><thead><tr><th>ARTICLE</th><th>AUTHOR</th><th>CATEGORY</th><th>DATE</th><th>STATUS</th><th>ACTION</th></tr></thead><tbody>
+          <tr><td><strong>How Technology Is Changing Education</strong><small>technology-changing-education</small></td><td>Sarah Lee</td><td>Education</td><td>Nov 05, 2026</td><td><span class="status published">Published</span></td><td><a class="table-link" href="article-details.html">View</a></td></tr>
+          <tr><td><strong>Top Digital Trends to Watch</strong><small>digital-trends-2026</small></td><td>David Kim</td><td>Technology</td><td>Nov 04, 2026</td><td><span class="status draft">Draft</span></td><td><a class="table-link" href="article-details.html">View</a></td></tr>
+          <tr><td><strong>Simple Habits for Better Living</strong><small>better-living-habits</small></td><td>Emma Chen</td><td>Lifestyle</td><td>Nov 02, 2026</td><td><span class="status published">Published</span></td><td><a class="table-link" href="article-details.html">View</a></td></tr>
+          <tr><td><strong>A Beginner's Guide to Coding</strong><small>beginner-guide-coding</small></td><td>Michael Tan</td><td>Education</td><td>Oct 30, 2026</td><td><span class="status review">In review</span></td><td><a class="table-link" href="article-details.html">View</a></td></tr>
+        </tbody></table></div>
+        <div class="table-footer"><span>Showing 4 of 128 articles</span><div><button class="btn btn-light btn-small">Previous</button> <button class="btn btn-light btn-small">Next</button></div></div>
+      </section>
+      <p class="copyright">© 2026 ACMS. Article & Content Management System.</p>
+    </section>
+  </main>
+</div></body></html>
