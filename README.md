@@ -10,7 +10,7 @@ A static Phase 1 prototype for the JavaScript final project.
 - `style.css` – Shared responsive styling
 
 ## How to run
-1. Extract the ZIP file.
+1. Extract the files.
 2. Open `index.html` in a web browser.
 3. Use the navigation links to view the static screens.
 
