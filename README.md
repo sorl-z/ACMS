@@ -1,6 +1,6 @@
 # ACMS – Article & Content Management System (Phase 1)
 
-A static Phase 1 prototype for the JavaScript final project.
+A static Phase 1 prototype for the JavaScript Midterm project.
 
 ## Included pages
 - `index.html` – Login screen (static form; no authentication)
