@@ -19,7 +19,9 @@ This prototype uses HTML and CSS only. Forms and buttons are visual/static proto
 
 ## Team
 -Heng Sorl (Power Slide, and index file created)
+
 -Heng SengHour (Article-details,and Article-form created)
+
 -Hour Channavy (Dashboard and Style CSS created)
 
 
