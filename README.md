@@ -18,8 +18,8 @@ A static Phase 1 prototype for the JavaScript Midterm project.
 This prototype uses HTML and CSS only. Forms and buttons are visual/static prototypes; they do not save, edit, delete, search, authenticate, or publish data. Those JavaScript features are for Phase 2.
 
 ## Team
-Heng Sorl (Power Slide, and index file created)
-Heng SengHour (Article-details,and Article-form created)
-Hour Channavy (Dashboard and Style CSS created)
+-Heng Sorl (Power Slide, and index file created)
+-Heng SengHour (Article-details,and Article-form created)
+-Hour Channavy (Dashboard and Style CSS created)
 
 
